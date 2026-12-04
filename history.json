@@ -19,5 +19,28 @@
    "Проект приказа Минцифры: отключение доменов .ru/.рф/.su за три часа",
    "Троян WebRAT под видом VPN для Discord (F6)"
   ]
+ },
+ {
+  "date": "2026-12-04-pm",
+  "links": [
+   "https://vz.ru/news/2026/12/4/1484587.html",
+   "https://www.anti-malware.ru/news/2026-12-02-111332/52253",
+   "https://www.securitylab.ru/news/584954.php",
+   "https://www.anti-malware.ru/news/2026-12-04-111332/52288",
+   "https://tass.ru/obschestvo/28384995",
+   "https://tass.ru/obschestvo/28384883",
+   "https://www.anti-malware.ru/news/2026-12-04-111332/52286",
+   "https://tproger.ru/news/sozdatel-wireguard-nachal-rabotu-nad-wireguard-v2-s-postkvantovo",
+   "https://www.securitylab.ru/news/584599.php"
+  ],
+  "topics": [
+   "МВД: вредоносное ПО для Android под видом VPN, банков и модов",
+   "Android-троян TZRat транслирует экран, маскируется под Chrome (ESET)",
+   "DDoS-атака на сайт РБК 4 декабря",
+   "Отчёт РКН за ноябрь: фишинговые сайты и DDoS",
+   "MAX запрашивает превью ссылок под идентификатором TelegramBot (BotHunt)",
+   "Автор WireGuard начал проработку v2 с постквантовой защитой",
+   "Давление на VPN в США и Европе: законопроекты о блокировке пиратских сайтов"
+  ]
  }
 ]
