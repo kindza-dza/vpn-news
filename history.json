@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "date": "2026-12-04",
+  "links": [
+   "https://www.anti-malware.ru/news/2026-12-03-111332/52268",
+   "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
+   "https://www.anti-malware.ru/news/2026-12-02-111332/52247",
+   "https://kod.ru/blokirovki-serverov-za-minuty",
+   "https://www.securitylab.ru/news/584969.php",
+   "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361",
+   "https://www.securitylab.ru/news/584951.php",
+   "https://www.vedomosti.ru/technology/news/2026/11/12/1244682-discord-roblox"
+  ],
+  "topics": [
+   "Фейковый «государственный VPN» с банковскими троянами для Android (BI.ZONE, 30+ сайтов)",
+   "Скорость блокировки VPN-серверов выросла до минут (исследование по чатам администраторов)",
+   "Обрывы соединений после 14–16 КБ в сети МТС (Red Atlas)",
+   "Расследование Amnezia VPN: российские приложения как возможный источник адресов VPN-серверов",
+   "Проект приказа Минцифры: отключение доменов .ru/.рф/.su за три часа",
+   "Троян WebRAT под видом VPN для Discord (F6)"
+  ]
+ }
+]
