@@ -42,5 +42,29 @@
    "Автор WireGuard начал проработку v2 с постквантовой защитой",
    "Давление на VPN в США и Европе: законопроекты о блокировке пиратских сайтов"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "links": [
+   "https://news.rambler.ru/games/57538596-snachala-rossiyskiy-beget-teper-nemetskiy-ionos-hakery-dobralis-do-oblachnoy-infrastruktury-esche-odnogo-krupnogo-provaydera/",
+   "https://borncity.com/blog/2026/12/02/cybervorfall-in-ionos-public-cloud-2-dezember-2026/",
+   "https://www.kommersant.ru/doc/9147670",
+   "https://safe.cnews.ru/news/line/2026-12-03_rustore_i_f6_predupredili_o_moshennicheskih",
+   "https://www.cnews.ru/news/top/2026-11-23_opasnoe_prilozhenie_pod_vidom",
+   "https://www.rbc.ru/spb_sz/02/12/2026/6b0fdfea54bdef65ac03ecfb",
+   "https://www.anti-malware.ru/news/2026-11-23-111332/52140",
+   "https://tass.ru/ekonomika/28385651",
+   "https://www.anti-malware.ru/news/2026-12-04-111332/52284"
+  ],
+  "topics": [
+   "Кибератака на облако IONOS, сбои VPN Gateway",
+   "Поддельные страницы с анимацией «взлома Госуслуг» (МВД)",
+   "Предновогодние мошеннические схемы (RuStore, F6)",
+   "Вредоносный APK под видом ИИ-обработки фото (МВД)",
+   "Сбой интернета «Дом.ру» в Петербурге 2 декабря",
+   "Неполадки в системе «Почты России» 4 декабря",
+   "Проект Минцифры: жалобы на кибермошенничество через Госуслуги",
+   "Роса Мессенджер вышел на Android"
+  ]
  }
 ]
