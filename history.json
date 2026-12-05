@@ -66,5 +66,25 @@
    "Проект Минцифры: жалобы на кибермошенничество через Госуслуги",
    "Роса Мессенджер вышел на Android"
   ]
+ },
+ {
+  "date": "2026-12-05-pm",
+  "links": [
+   "https://www.anti-malware.ru/news/2026-12-04-111332/52290",
+   "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+   "https://29.ru/text/incidents/2026/12/05/76812852/",
+   "https://www.rbc.ru/rbcfreenews/6b0efca23266fe99d09fe061",
+   "https://habr.com/ru/companies/F6/articles/1114870/",
+   "https://www.interfax.ru/russia/1133002",
+   "https://www.cnews.ru/news/top/2026-12-03_pokupajte_novyjsamyj_populyarnyj"
+  ],
+  "topics": [
+   "Уязвимость старого Chrome для Android: кража сохранённых паролей (предупреждение Binance)",
+   "Ограничение мобильного интернета и «белый список» в Архангельской области 5 декабря",
+   "Пояснения Минцифры о проекте отключения доменов за три часа (продолжение)",
+   "Атаки на бухгалтеров и интернет-банк компаний, вредонос под видом «Госсертификата» (F6)",
+   "Минцифры: запуск базы IMEI не затронет уже используемые телефоны",
+   "WhatsApp перестал работать на iPhone со старыми iOS"
+  ]
  }
 ]
