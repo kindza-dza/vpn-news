@@ -86,5 +86,23 @@
    "Минцифры: запуск базы IMEI не затронет уже используемые телефоны",
    "WhatsApp перестал работать на iPhone со старыми iOS"
   ]
+ },
+ {
+  "date": "2026-12-06-pm",
+  "links": [
+   "https://www.securitylab.ru/news/585128.php",
+   "https://www.securitylab.ru/news/585192.php",
+   "https://www.vedomosti.ru/society/news/2026/11/30/1416801-informsistemi-rosselhoznadzora",
+   "https://kod.ru/vpn-hosting-year-ban",
+   "https://www.kommersant.ru/doc/9148785",
+   "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361"
+  ],
+  "topics": [
+   "Коллективный иск против Urban VPN (перехват переписки с ИИ)",
+   "Туркменистан: интернет урезан до 256 Кбит/с",
+   "«Белые списки»: 900 ресурсов, Россельхознадзор",
+   "Проект Минцифры: годовой запрет хостинга владельцам VPN (продолжение, октябрь)",
+   "Поддельный госVPN, Коммерсантъ (продолжение)"
+  ]
  }
 ]
