@@ -129,5 +129,24 @@
    "Ростелеком: защита прямой линии 10 декабря",
    "Шадаев: «чёрный октябрь» киберинцидентов"
   ]
+ },
+ {
+  "date": "2026-12-07-pm",
+  "links": [
+   "https://www.ridus.ru/zloumyshlenniki-ukrali-26-tys--rublej-u-zhitelnicy-cherez-vredonosnyj-vpn-1008230.html",
+   "https://www.cnews.ru/news/top/2026-10-06_za_eto_nedorazumenie_my_ne",
+   "https://ru.themoscowtimes.com/2026/09/29/posle-viborov-v-dumu-v-rossii-nachalas-volna-blokirovok-vpn-a207251",
+   "https://www.cnews.ru/news/top/2026-08-31_mintsifry_potrebovalo_ot",
+   "https://www.cnews.ru/news/top/2026-10-16_nejroseti_natselyat_protiv",
+   "https://habr.com/ru/articles/1116412"
+  ],
+  "topics": [
+   "Вредоносный VPN в ХМАО: потеряно 26 тыс. руб. (МВД региона)",
+   "Падение мобильного трафика в России, II кв. 2026 (Минцифры, октябрь)",
+   "Волна блокировок VPN после выборов в Госдуму (сентябрь)",
+   "Очистка белых списков от скрытых VPN, отдельные подсети (август)",
+   "Нейросети для выявления VPN, 95% цель (октябрь)",
+   "Поддельное письмо «РКН» разработчику приложения"
+  ]
  }
 ]
