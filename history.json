@@ -104,5 +104,30 @@
    "Проект Минцифры: годовой запрет хостинга владельцам VPN (продолжение, октябрь)",
    "Поддельный госVPN, Коммерсантъ (продолжение)"
   ]
+ },
+ {
+  "date": "2026-12-07",
+  "links": [
+   "https://habr.com/ru/articles/1115342/",
+   "https://www.kommersant.ru/doc/9164515",
+   "https://kod.ru/anb-ii-kriptografiya-pauza",
+   "https://www.kommersant.ru/doc/9164612",
+   "https://www.vedomosti.ru/investments/news/2026/12/05/1418262-bitkoin-obvalilsya",
+   "https://www.vedomosti.ru/society/news/2026/12/06/1418368-mvd-predupredilo",
+   "https://www.kommersant.ru/doc/9164685",
+   "https://kod.ru/rostelekom-pryamaya-liniya-kiberugrozy",
+   "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij"
+  ],
+  "topics": [
+   "Заявление США (АНБ/CISA) и девяти компаний: ИИ нашёл слабости в криптографии, ускорение перехода на постквантовую",
+   "OpenAI и Anthropic: уязвимости «существовали всегда»",
+   "АНБ планирует ограничить ИИ-исследования шифров",
+   "Chrome с 15.03.2027 блокирует сертификаты ECDSA P-256",
+   "Биткойн ниже $42 000 на опасениях за криптографию",
+   "МВД: схема с «поддержкой мессенджера»",
+   "ФБР: ИИ-инструмент ARTEX у хакеров",
+   "Ростелеком: защита прямой линии 10 декабря",
+   "Шадаев: «чёрный октябрь» киберинцидентов"
+  ]
  }
 ]
