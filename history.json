@@ -148,5 +148,25 @@
    "Нейросети для выявления VPN, 95% цель (октябрь)",
    "Поддельное письмо «РКН» разработчику приложения"
   ]
+ },
+ {
+  "date": "2026-12-08",
+  "links": [
+   "https://www.anti-malware.ru/news/2026-12-07-111332/52302",
+   "https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html",
+   "https://www.kommersant.ru/doc/9165731",
+   "https://www.anti-malware.ru/news/2026-12-07-111332/52301",
+   "https://www.vedomosti.ru/society/news/2026/12/07/1418519-chetire-priznaka",
+   "https://kod.ru/tailand-vk-ban",
+   "https://www.vedomosti.ru/society/news/2026/12/02/1417312-sud-oshtrafoval"
+  ],
+  "topics": [
+   "Уязвимость Telegram в голосовых сообщениях (FFmpeg), реакция Дурова",
+   "Проект ЦБ: ограничения операций при расторжении договора связи",
+   "Red Atlas: блокировки ТСПУ сохраняются на IP после смены владельца",
+   "МВД: четыре признака схемы «сообщение от начальника»",
+   "ВКонтакте не открывается в Таиланде (не подтверждено)",
+   "Штрафы Valve, Google, TikTok 2 декабря"
+  ]
  }
 ]
