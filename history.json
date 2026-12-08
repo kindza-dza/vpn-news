@@ -168,5 +168,26 @@
    "ВКонтакте не открывается в Таиланде (не подтверждено)",
    "Штрафы Valve, Google, TikTok 2 декабря"
   ]
+ },
+ {
+  "date": "2026-12-08-pm",
+  "links": [
+   "https://www.techradar.com/vpn/vpn-privacy-security/uk-ministers-target-vpns-in-push-to-enforce-upcoming-under-16-social-media-ban",
+   "https://www.securitylab.ru/news/584803.php",
+   "https://cisoclub.ru/zloumyshlenniki-rasprostranjajut-stilery-cherez-poddelnye-repozitorii-na-github/",
+   "https://www.anti-malware.ru/news/2026-12-08-111332/52317",
+   "https://www.osnmedia.ru/obshhestvo/popov-raskryl-shemu-moshennikov-s-blokirovkoj-sbp-i-kodami-iz-sms",
+   "https://ria.ru/20261208/moshenniki-2136834093.html",
+   "https://www.techradar.com/pro/security/experts-warn-microsoft-store-infiltrated-by-fake-2fa-and-ai-apps-to-hide-malware"
+  ],
+  "topics": [
+   "Британия: запрет соцсетей до 16 лет и переговоры с VPN-компаниями",
+   "Индия, Пунч: дела на двух женщин за VPN",
+   "Поддельные репозитории GitHub со стилерами (ClickFix)",
+   "WhatsApp Scam Alert",
+   "Звонки о «подозрительном переводе по СБП»",
+   "Мошенничество под видом «Тайного Санты»",
+   "Вредоносные приложения в Microsoft Store (Unit 42)"
+  ]
  }
 ]
