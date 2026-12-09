@@ -189,5 +189,27 @@
    "Мошенничество под видом «Тайного Санты»",
    "Вредоносные приложения в Microsoft Store (Unit 42)"
   ]
+ },
+ {
+  "date": "2026-12-09-pm",
+  "links": [
+   "https://www.securitylab.ru/news/585294.php",
+   "https://www.securitylab.ru/news/585319.php",
+   "https://ru.themoscowtimes.com/2026/12/09/v-kremle-prizvali-rossiyan-terpet-otklyucheniya-interneta-i-smotret-tv-a813946",
+   "https://www.anti-malware.ru/news/2026-12-09-111332/52334",
+   "https://www.securitylab.ru/news/585079.php",
+   "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
+   "https://www.securitylab.ru/news/585027.php",
+   "https://kod.ru/vpn-fail-bely-spisok",
+   "https://www.kommersant.ru/doc/8709060"
+  ],
+  "topics": [
+   "Red Atlas: избирательная фильтрация по SNI на зарубежных хостингах",
+   "Обрыв потока после 14–24 КБ у VLESS и AmneziaWG, «подключено», но не грузит",
+   "Песков: терпеть ограничения мобильного интернета, белые списки, прямая линия",
+   "Android: приложения видят VPN из другого профиля (СберТех)",
+   "Продолжение: фейковый госVPN, BI.ZONE, GosuVPN/ZloyRAT",
+   "Контекст: скорость блокировок, белые списки, ограничения для разработчиков"
+  ]
  }
 ]
