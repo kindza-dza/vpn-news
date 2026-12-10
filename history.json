@@ -1,215 +1,234 @@
 [
- {
-  "date": "2026-12-04",
-  "links": [
-   "https://www.anti-malware.ru/news/2026-12-03-111332/52268",
-   "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
-   "https://www.anti-malware.ru/news/2026-12-02-111332/52247",
-   "https://kod.ru/blokirovki-serverov-za-minuty",
-   "https://www.securitylab.ru/news/584969.php",
-   "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361",
-   "https://www.securitylab.ru/news/584951.php",
-   "https://www.vedomosti.ru/technology/news/2026/11/12/1244682-discord-roblox"
-  ],
-  "topics": [
-   "Фейковый «государственный VPN» с банковскими троянами для Android (BI.ZONE, 30+ сайтов)",
-   "Скорость блокировки VPN-серверов выросла до минут (исследование по чатам администраторов)",
-   "Обрывы соединений после 14–16 КБ в сети МТС (Red Atlas)",
-   "Расследование Amnezia VPN: российские приложения как возможный источник адресов VPN-серверов",
-   "Проект приказа Минцифры: отключение доменов .ru/.рф/.su за три часа",
-   "Троян WebRAT под видом VPN для Discord (F6)"
-  ]
- },
- {
-  "date": "2026-12-04-pm",
-  "links": [
-   "https://vz.ru/news/2026/12/4/1484587.html",
-   "https://www.anti-malware.ru/news/2026-12-02-111332/52253",
-   "https://www.securitylab.ru/news/584954.php",
-   "https://www.anti-malware.ru/news/2026-12-04-111332/52288",
-   "https://tass.ru/obschestvo/28384995",
-   "https://tass.ru/obschestvo/28384883",
-   "https://www.anti-malware.ru/news/2026-12-04-111332/52286",
-   "https://tproger.ru/news/sozdatel-wireguard-nachal-rabotu-nad-wireguard-v2-s-postkvantovo",
-   "https://www.securitylab.ru/news/584599.php"
-  ],
-  "topics": [
-   "МВД: вредоносное ПО для Android под видом VPN, банков и модов",
-   "Android-троян TZRat транслирует экран, маскируется под Chrome (ESET)",
-   "DDoS-атака на сайт РБК 4 декабря",
-   "Отчёт РКН за ноябрь: фишинговые сайты и DDoS",
-   "MAX запрашивает превью ссылок под идентификатором TelegramBot (BotHunt)",
-   "Автор WireGuard начал проработку v2 с постквантовой защитой",
-   "Давление на VPN в США и Европе: законопроекты о блокировке пиратских сайтов"
-  ]
- },
- {
-  "date": "2026-12-05",
-  "links": [
-   "https://news.rambler.ru/games/57538596-snachala-rossiyskiy-beget-teper-nemetskiy-ionos-hakery-dobralis-do-oblachnoy-infrastruktury-esche-odnogo-krupnogo-provaydera/",
-   "https://borncity.com/blog/2026/12/02/cybervorfall-in-ionos-public-cloud-2-dezember-2026/",
-   "https://www.kommersant.ru/doc/9147670",
-   "https://safe.cnews.ru/news/line/2026-12-03_rustore_i_f6_predupredili_o_moshennicheskih",
-   "https://www.cnews.ru/news/top/2026-11-23_opasnoe_prilozhenie_pod_vidom",
-   "https://www.rbc.ru/spb_sz/02/12/2026/6b0fdfea54bdef65ac03ecfb",
-   "https://www.anti-malware.ru/news/2026-11-23-111332/52140",
-   "https://tass.ru/ekonomika/28385651",
-   "https://www.anti-malware.ru/news/2026-12-04-111332/52284"
-  ],
-  "topics": [
-   "Кибератака на облако IONOS, сбои VPN Gateway",
-   "Поддельные страницы с анимацией «взлома Госуслуг» (МВД)",
-   "Предновогодние мошеннические схемы (RuStore, F6)",
-   "Вредоносный APK под видом ИИ-обработки фото (МВД)",
-   "Сбой интернета «Дом.ру» в Петербурге 2 декабря",
-   "Неполадки в системе «Почты России» 4 декабря",
-   "Проект Минцифры: жалобы на кибермошенничество через Госуслуги",
-   "Роса Мессенджер вышел на Android"
-  ]
- },
- {
-  "date": "2026-12-05-pm",
-  "links": [
-   "https://www.anti-malware.ru/news/2026-12-04-111332/52290",
-   "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
-   "https://29.ru/text/incidents/2026/12/05/76812852/",
-   "https://www.rbc.ru/rbcfreenews/6b0efca23266fe99d09fe061",
-   "https://habr.com/ru/companies/F6/articles/1114870/",
-   "https://www.interfax.ru/russia/1133002",
-   "https://www.cnews.ru/news/top/2026-12-03_pokupajte_novyjsamyj_populyarnyj"
-  ],
-  "topics": [
-   "Уязвимость старого Chrome для Android: кража сохранённых паролей (предупреждение Binance)",
-   "Ограничение мобильного интернета и «белый список» в Архангельской области 5 декабря",
-   "Пояснения Минцифры о проекте отключения доменов за три часа (продолжение)",
-   "Атаки на бухгалтеров и интернет-банк компаний, вредонос под видом «Госсертификата» (F6)",
-   "Минцифры: запуск базы IMEI не затронет уже используемые телефоны",
-   "WhatsApp перестал работать на iPhone со старыми iOS"
-  ]
- },
- {
-  "date": "2026-12-06-pm",
-  "links": [
-   "https://www.securitylab.ru/news/585128.php",
-   "https://www.securitylab.ru/news/585192.php",
-   "https://www.vedomosti.ru/society/news/2026/11/30/1416801-informsistemi-rosselhoznadzora",
-   "https://kod.ru/vpn-hosting-year-ban",
-   "https://www.kommersant.ru/doc/9148785",
-   "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361"
-  ],
-  "topics": [
-   "Коллективный иск против Urban VPN (перехват переписки с ИИ)",
-   "Туркменистан: интернет урезан до 256 Кбит/с",
-   "«Белые списки»: 900 ресурсов, Россельхознадзор",
-   "Проект Минцифры: годовой запрет хостинга владельцам VPN (продолжение, октябрь)",
-   "Поддельный госVPN, Коммерсантъ (продолжение)"
-  ]
- },
- {
-  "date": "2026-12-07",
-  "links": [
-   "https://habr.com/ru/articles/1115342/",
-   "https://www.kommersant.ru/doc/9164515",
-   "https://kod.ru/anb-ii-kriptografiya-pauza",
-   "https://www.kommersant.ru/doc/9164612",
-   "https://www.vedomosti.ru/investments/news/2026/12/05/1418262-bitkoin-obvalilsya",
-   "https://www.vedomosti.ru/society/news/2026/12/06/1418368-mvd-predupredilo",
-   "https://www.kommersant.ru/doc/9164685",
-   "https://kod.ru/rostelekom-pryamaya-liniya-kiberugrozy",
-   "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij"
-  ],
-  "topics": [
-   "Заявление США (АНБ/CISA) и девяти компаний: ИИ нашёл слабости в криптографии, ускорение перехода на постквантовую",
-   "OpenAI и Anthropic: уязвимости «существовали всегда»",
-   "АНБ планирует ограничить ИИ-исследования шифров",
-   "Chrome с 15.03.2027 блокирует сертификаты ECDSA P-256",
-   "Биткойн ниже $42 000 на опасениях за криптографию",
-   "МВД: схема с «поддержкой мессенджера»",
-   "ФБР: ИИ-инструмент ARTEX у хакеров",
-   "Ростелеком: защита прямой линии 10 декабря",
-   "Шадаев: «чёрный октябрь» киберинцидентов"
-  ]
- },
- {
-  "date": "2026-12-07-pm",
-  "links": [
-   "https://www.ridus.ru/zloumyshlenniki-ukrali-26-tys--rublej-u-zhitelnicy-cherez-vredonosnyj-vpn-1008230.html",
-   "https://www.cnews.ru/news/top/2026-10-06_za_eto_nedorazumenie_my_ne",
-   "https://ru.themoscowtimes.com/2026/09/29/posle-viborov-v-dumu-v-rossii-nachalas-volna-blokirovok-vpn-a207251",
-   "https://www.cnews.ru/news/top/2026-08-31_mintsifry_potrebovalo_ot",
-   "https://www.cnews.ru/news/top/2026-10-16_nejroseti_natselyat_protiv",
-   "https://habr.com/ru/articles/1116412"
-  ],
-  "topics": [
-   "Вредоносный VPN в ХМАО: потеряно 26 тыс. руб. (МВД региона)",
-   "Падение мобильного трафика в России, II кв. 2026 (Минцифры, октябрь)",
-   "Волна блокировок VPN после выборов в Госдуму (сентябрь)",
-   "Очистка белых списков от скрытых VPN, отдельные подсети (август)",
-   "Нейросети для выявления VPN, 95% цель (октябрь)",
-   "Поддельное письмо «РКН» разработчику приложения"
-  ]
- },
- {
-  "date": "2026-12-08",
-  "links": [
-   "https://www.anti-malware.ru/news/2026-12-07-111332/52302",
-   "https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html",
-   "https://www.kommersant.ru/doc/9165731",
-   "https://www.anti-malware.ru/news/2026-12-07-111332/52301",
-   "https://www.vedomosti.ru/society/news/2026/12/07/1418519-chetire-priznaka",
-   "https://kod.ru/tailand-vk-ban",
-   "https://www.vedomosti.ru/society/news/2026/12/02/1417312-sud-oshtrafoval"
-  ],
-  "topics": [
-   "Уязвимость Telegram в голосовых сообщениях (FFmpeg), реакция Дурова",
-   "Проект ЦБ: ограничения операций при расторжении договора связи",
-   "Red Atlas: блокировки ТСПУ сохраняются на IP после смены владельца",
-   "МВД: четыре признака схемы «сообщение от начальника»",
-   "ВКонтакте не открывается в Таиланде (не подтверждено)",
-   "Штрафы Valve, Google, TikTok 2 декабря"
-  ]
- },
- {
-  "date": "2026-12-08-pm",
-  "links": [
-   "https://www.techradar.com/vpn/vpn-privacy-security/uk-ministers-target-vpns-in-push-to-enforce-upcoming-under-16-social-media-ban",
-   "https://www.securitylab.ru/news/584803.php",
-   "https://cisoclub.ru/zloumyshlenniki-rasprostranjajut-stilery-cherez-poddelnye-repozitorii-na-github/",
-   "https://www.anti-malware.ru/news/2026-12-08-111332/52317",
-   "https://www.osnmedia.ru/obshhestvo/popov-raskryl-shemu-moshennikov-s-blokirovkoj-sbp-i-kodami-iz-sms",
-   "https://ria.ru/20261208/moshenniki-2136834093.html",
-   "https://www.techradar.com/pro/security/experts-warn-microsoft-store-infiltrated-by-fake-2fa-and-ai-apps-to-hide-malware"
-  ],
-  "topics": [
-   "Британия: запрет соцсетей до 16 лет и переговоры с VPN-компаниями",
-   "Индия, Пунч: дела на двух женщин за VPN",
-   "Поддельные репозитории GitHub со стилерами (ClickFix)",
-   "WhatsApp Scam Alert",
-   "Звонки о «подозрительном переводе по СБП»",
-   "Мошенничество под видом «Тайного Санты»",
-   "Вредоносные приложения в Microsoft Store (Unit 42)"
-  ]
- },
- {
-  "date": "2026-12-09-pm",
-  "links": [
-   "https://www.securitylab.ru/news/585294.php",
-   "https://www.securitylab.ru/news/585319.php",
-   "https://ru.themoscowtimes.com/2026/12/09/v-kremle-prizvali-rossiyan-terpet-otklyucheniya-interneta-i-smotret-tv-a813946",
-   "https://www.anti-malware.ru/news/2026-12-09-111332/52334",
-   "https://www.securitylab.ru/news/585079.php",
-   "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
-   "https://www.securitylab.ru/news/585027.php",
-   "https://kod.ru/vpn-fail-bely-spisok",
-   "https://www.kommersant.ru/doc/8709060"
-  ],
-  "topics": [
-   "Red Atlas: избирательная фильтрация по SNI на зарубежных хостингах",
-   "Обрыв потока после 14–24 КБ у VLESS и AmneziaWG, «подключено», но не грузит",
-   "Песков: терпеть ограничения мобильного интернета, белые списки, прямая линия",
-   "Android: приложения видят VPN из другого профиля (СберТех)",
-   "Продолжение: фейковый госVPN, BI.ZONE, GosuVPN/ZloyRAT",
-   "Контекст: скорость блокировок, белые списки, ограничения для разработчиков"
-  ]
- }
+    {
+        "date":  "2026-12-04",
+        "links":  [
+                      "https://www.anti-malware.ru/news/2026-12-03-111332/52268",
+                      "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
+                      "https://www.anti-malware.ru/news/2026-12-02-111332/52247",
+                      "https://kod.ru/blokirovki-serverov-za-minuty",
+                      "https://www.securitylab.ru/news/584969.php",
+                      "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361",
+                      "https://www.securitylab.ru/news/584951.php",
+                      "https://www.vedomosti.ru/technology/news/2026/11/12/1244682-discord-roblox"
+                  ],
+        "topics":  [
+                       "Фейковый «государственный VPN» с банковскими троянами для Android (BI.ZONE, 30+ сайтов)",
+                       "Скорость блокировки VPN-серверов выросла до минут (исследование по чатам администраторов)",
+                       "Обрывы соединений после 14–16 КБ в сети МТС (Red Atlas)",
+                       "Расследование Amnezia VPN: российские приложения как возможный источник адресов VPN-серверов",
+                       "Проект приказа Минцифры: отключение доменов .ru/.рф/.su за три часа",
+                       "Троян WebRAT под видом VPN для Discord (F6)"
+                   ]
+    },
+    {
+        "date":  "2026-12-04-pm",
+        "links":  [
+                      "https://vz.ru/news/2026/12/4/1484587.html",
+                      "https://www.anti-malware.ru/news/2026-12-02-111332/52253",
+                      "https://www.securitylab.ru/news/584954.php",
+                      "https://www.anti-malware.ru/news/2026-12-04-111332/52288",
+                      "https://tass.ru/obschestvo/28384995",
+                      "https://tass.ru/obschestvo/28384883",
+                      "https://www.anti-malware.ru/news/2026-12-04-111332/52286",
+                      "https://tproger.ru/news/sozdatel-wireguard-nachal-rabotu-nad-wireguard-v2-s-postkvantovo",
+                      "https://www.securitylab.ru/news/584599.php"
+                  ],
+        "topics":  [
+                       "МВД: вредоносное ПО для Android под видом VPN, банков и модов",
+                       "Android-троян TZRat транслирует экран, маскируется под Chrome (ESET)",
+                       "DDoS-атака на сайт РБК 4 декабря",
+                       "Отчёт РКН за ноябрь: фишинговые сайты и DDoS",
+                       "MAX запрашивает превью ссылок под идентификатором TelegramBot (BotHunt)",
+                       "Автор WireGuard начал проработку v2 с постквантовой защитой",
+                       "Давление на VPN в США и Европе: законопроекты о блокировке пиратских сайтов"
+                   ]
+    },
+    {
+        "date":  "2026-12-05",
+        "links":  [
+                      "https://news.rambler.ru/games/57538596-snachala-rossiyskiy-beget-teper-nemetskiy-ionos-hakery-dobralis-do-oblachnoy-infrastruktury-esche-odnogo-krupnogo-provaydera/",
+                      "https://borncity.com/blog/2026/12/02/cybervorfall-in-ionos-public-cloud-2-dezember-2026/",
+                      "https://www.kommersant.ru/doc/9147670",
+                      "https://safe.cnews.ru/news/line/2026-12-03_rustore_i_f6_predupredili_o_moshennicheskih",
+                      "https://www.cnews.ru/news/top/2026-11-23_opasnoe_prilozhenie_pod_vidom",
+                      "https://www.rbc.ru/spb_sz/02/12/2026/6b0fdfea54bdef65ac03ecfb",
+                      "https://www.anti-malware.ru/news/2026-11-23-111332/52140",
+                      "https://tass.ru/ekonomika/28385651",
+                      "https://www.anti-malware.ru/news/2026-12-04-111332/52284"
+                  ],
+        "topics":  [
+                       "Кибератака на облако IONOS, сбои VPN Gateway",
+                       "Поддельные страницы с анимацией «взлома Госуслуг» (МВД)",
+                       "Предновогодние мошеннические схемы (RuStore, F6)",
+                       "Вредоносный APK под видом ИИ-обработки фото (МВД)",
+                       "Сбой интернета «Дом.ру» в Петербурге 2 декабря",
+                       "Неполадки в системе «Почты России» 4 декабря",
+                       "Проект Минцифры: жалобы на кибермошенничество через Госуслуги",
+                       "Роса Мессенджер вышел на Android"
+                   ]
+    },
+    {
+        "date":  "2026-12-05-pm",
+        "links":  [
+                      "https://www.anti-malware.ru/news/2026-12-04-111332/52290",
+                      "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords",
+                      "https://29.ru/text/incidents/2026/12/05/76812852/",
+                      "https://www.rbc.ru/rbcfreenews/6b0efca23266fe99d09fe061",
+                      "https://habr.com/ru/companies/F6/articles/1114870/",
+                      "https://www.interfax.ru/russia/1133002",
+                      "https://www.cnews.ru/news/top/2026-12-03_pokupajte_novyjsamyj_populyarnyj"
+                  ],
+        "topics":  [
+                       "Уязвимость старого Chrome для Android: кража сохранённых паролей (предупреждение Binance)",
+                       "Ограничение мобильного интернета и «белый список» в Архангельской области 5 декабря",
+                       "Пояснения Минцифры о проекте отключения доменов за три часа (продолжение)",
+                       "Атаки на бухгалтеров и интернет-банк компаний, вредонос под видом «Госсертификата» (F6)",
+                       "Минцифры: запуск базы IMEI не затронет уже используемые телефоны",
+                       "WhatsApp перестал работать на iPhone со старыми iOS"
+                   ]
+    },
+    {
+        "date":  "2026-12-06-pm",
+        "links":  [
+                      "https://www.securitylab.ru/news/585128.php",
+                      "https://www.securitylab.ru/news/585192.php",
+                      "https://www.vedomosti.ru/society/news/2026/11/30/1416801-informsistemi-rosselhoznadzora",
+                      "https://kod.ru/vpn-hosting-year-ban",
+                      "https://www.kommersant.ru/doc/9148785",
+                      "https://ru.themoscowtimes.com/2026/12/01/rossiyskie-kompanii-nachali-massovo-peredavat-dannye-dlya-blokirovki-vpn-a813361"
+                  ],
+        "topics":  [
+                       "Коллективный иск против Urban VPN (перехват переписки с ИИ)",
+                       "Туркменистан: интернет урезан до 256 Кбит/с",
+                       "«Белые списки»: 900 ресурсов, Россельхознадзор",
+                       "Проект Минцифры: годовой запрет хостинга владельцам VPN (продолжение, октябрь)",
+                       "Поддельный госVPN, Коммерсантъ (продолжение)"
+                   ]
+    },
+    {
+        "date":  "2026-12-07",
+        "links":  [
+                      "https://habr.com/ru/articles/1115342/",
+                      "https://www.kommersant.ru/doc/9164515",
+                      "https://kod.ru/anb-ii-kriptografiya-pauza",
+                      "https://www.kommersant.ru/doc/9164612",
+                      "https://www.vedomosti.ru/investments/news/2026/12/05/1418262-bitkoin-obvalilsya",
+                      "https://www.vedomosti.ru/society/news/2026/12/06/1418368-mvd-predupredilo",
+                      "https://www.kommersant.ru/doc/9164685",
+                      "https://kod.ru/rostelekom-pryamaya-liniya-kiberugrozy",
+                      "https://www.cnews.ru/news/top/2026-11-26_shadaev_nazval_proshedshij"
+                  ],
+        "topics":  [
+                       "Заявление США (АНБ/CISA) и девяти компаний: ИИ нашёл слабости в криптографии, ускорение перехода на постквантовую",
+                       "OpenAI и Anthropic: уязвимости «существовали всегда»",
+                       "АНБ планирует ограничить ИИ-исследования шифров",
+                       "Chrome с 15.03.2027 блокирует сертификаты ECDSA P-256",
+                       "Биткойн ниже $42 000 на опасениях за криптографию",
+                       "МВД: схема с «поддержкой мессенджера»",
+                       "ФБР: ИИ-инструмент ARTEX у хакеров",
+                       "Ростелеком: защита прямой линии 10 декабря",
+                       "Шадаев: «чёрный октябрь» киберинцидентов"
+                   ]
+    },
+    {
+        "date":  "2026-12-07-pm",
+        "links":  [
+                      "https://www.ridus.ru/zloumyshlenniki-ukrali-26-tys--rublej-u-zhitelnicy-cherez-vredonosnyj-vpn-1008230.html",
+                      "https://www.cnews.ru/news/top/2026-10-06_za_eto_nedorazumenie_my_ne",
+                      "https://ru.themoscowtimes.com/2026/09/29/posle-viborov-v-dumu-v-rossii-nachalas-volna-blokirovok-vpn-a207251",
+                      "https://www.cnews.ru/news/top/2026-08-31_mintsifry_potrebovalo_ot",
+                      "https://www.cnews.ru/news/top/2026-10-16_nejroseti_natselyat_protiv",
+                      "https://habr.com/ru/articles/1116412"
+                  ],
+        "topics":  [
+                       "Вредоносный VPN в ХМАО: потеряно 26 тыс. руб. (МВД региона)",
+                       "Падение мобильного трафика в России, II кв. 2026 (Минцифры, октябрь)",
+                       "Волна блокировок VPN после выборов в Госдуму (сентябрь)",
+                       "Очистка белых списков от скрытых VPN, отдельные подсети (август)",
+                       "Нейросети для выявления VPN, 95% цель (октябрь)",
+                       "Поддельное письмо «РКН» разработчику приложения"
+                   ]
+    },
+    {
+        "date":  "2026-12-08",
+        "links":  [
+                      "https://www.anti-malware.ru/news/2026-12-07-111332/52302",
+                      "https://www.cyberkendra.com/2026/12/telegram-voice-message-rce-ffmpeg.html",
+                      "https://www.kommersant.ru/doc/9165731",
+                      "https://www.anti-malware.ru/news/2026-12-07-111332/52301",
+                      "https://www.vedomosti.ru/society/news/2026/12/07/1418519-chetire-priznaka",
+                      "https://kod.ru/tailand-vk-ban",
+                      "https://www.vedomosti.ru/society/news/2026/12/02/1417312-sud-oshtrafoval"
+                  ],
+        "topics":  [
+                       "Уязвимость Telegram в голосовых сообщениях (FFmpeg), реакция Дурова",
+                       "Проект ЦБ: ограничения операций при расторжении договора связи",
+                       "Red Atlas: блокировки ТСПУ сохраняются на IP после смены владельца",
+                       "МВД: четыре признака схемы «сообщение от начальника»",
+                       "ВКонтакте не открывается в Таиланде (не подтверждено)",
+                       "Штрафы Valve, Google, TikTok 2 декабря"
+                   ]
+    },
+    {
+        "date":  "2026-12-08-pm",
+        "links":  [
+                      "https://www.techradar.com/vpn/vpn-privacy-security/uk-ministers-target-vpns-in-push-to-enforce-upcoming-under-16-social-media-ban",
+                      "https://www.securitylab.ru/news/584803.php",
+                      "https://cisoclub.ru/zloumyshlenniki-rasprostranjajut-stilery-cherez-poddelnye-repozitorii-na-github/",
+                      "https://www.anti-malware.ru/news/2026-12-08-111332/52317",
+                      "https://www.osnmedia.ru/obshhestvo/popov-raskryl-shemu-moshennikov-s-blokirovkoj-sbp-i-kodami-iz-sms",
+                      "https://ria.ru/20261208/moshenniki-2136834093.html",
+                      "https://www.techradar.com/pro/security/experts-warn-microsoft-store-infiltrated-by-fake-2fa-and-ai-apps-to-hide-malware"
+                  ],
+        "topics":  [
+                       "Британия: запрет соцсетей до 16 лет и переговоры с VPN-компаниями",
+                       "Индия, Пунч: дела на двух женщин за VPN",
+                       "Поддельные репозитории GitHub со стилерами (ClickFix)",
+                       "WhatsApp Scam Alert",
+                       "Звонки о «подозрительном переводе по СБП»",
+                       "Мошенничество под видом «Тайного Санты»",
+                       "Вредоносные приложения в Microsoft Store (Unit 42)"
+                   ]
+    },
+    {
+        "date":  "2026-12-09-pm",
+        "links":  [
+                      "https://www.securitylab.ru/news/585294.php",
+                      "https://www.securitylab.ru/news/585319.php",
+                      "https://ru.themoscowtimes.com/2026/12/09/v-kremle-prizvali-rossiyan-terpet-otklyucheniya-interneta-i-smotret-tv-a813946",
+                      "https://www.anti-malware.ru/news/2026-12-09-111332/52334",
+                      "https://www.securitylab.ru/news/585079.php",
+                      "https://safe.cnews.ru/news/line/2026-12-03_zloumyshlenniki_nachali_predlagat",
+                      "https://www.securitylab.ru/news/585027.php",
+                      "https://kod.ru/vpn-fail-bely-spisok",
+                      "https://www.kommersant.ru/doc/8709060"
+                  ],
+        "topics":  [
+                       "Red Atlas: избирательная фильтрация по SNI на зарубежных хостингах",
+                       "Обрыв потока после 14–24 КБ у VLESS и AmneziaWG, «подключено», но не грузит",
+                       "Песков: терпеть ограничения мобильного интернета, белые списки, прямая линия",
+                       "Android: приложения видят VPN из другого профиля (СберТех)",
+                       "Продолжение: фейковый госVPN, BI.ZONE, GosuVPN/ZloyRAT",
+                       "Контекст: скорость блокировок, белые списки, ограничения для разработчиков"
+                   ]
+    },
+    {
+        "date":  "2026-12-10-pm",
+        "links":  [
+                      "https://habr.com/ru/articles/1117762/",
+                      "https://tproger.ru/news/hetzner-i-ovh-otkryty-iz-rossii-po-ip-no-v-mobilnom-zamere-pot",
+                      "https://habr.com/ru/articles/1118354/",
+                      "https://habr.com/ru/companies/redatlas/articles/1116862/",
+                      "https://www.securitylab.ru/news/585375.php",
+                      "https://nashaniva.com/amp/ru/411091"
+                  ],
+        "topics":  [
+                       "Обрыв после 14-24 КБ: VLESS Reality и AmneziaWG одинаково, проверки доступности врут",
+                       "Мобильный замер: обрыв после 16 КБ у Hetzner, OVH, DO, Vultr, Contabo, Gcore, Melbicom",
+                       "SNI-фильтрация: google/github/vk 0 из 12, example.com 12 из 12",
+                       "Red Atlas: подсеть помнит прокси-прошлое около месяца",
+                       "Трутнев против китайской модели, блокировки не отменяют",
+                       "Белые списки в регионах как норма"
+                   ]
+    }
 ]
