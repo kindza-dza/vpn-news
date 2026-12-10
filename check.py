@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Проверка репозитория: формат, объём, источники и повторы."""
 import glob, json, re, sys
+sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 from html.parser import HTMLParser
 bad = []
 def norm(u):
@@ -16,7 +17,7 @@ class P(HTMLParser):
     def handle_data(s, d): s.text += d
 seen, titles = {}, {}
 for f in sorted(glob.glob("posts/*.json")) + sorted(glob.glob("reserve/[0-9]*.json")):
-    d = json.load(open(f))
+    d = json.load(open(f, encoding='utf-8'))
     p = P(); p.feed(d["text"]); p.close()
     n = len(p.text)
     if p.st: bad.append(f + ": незакрытые теги")
@@ -38,6 +39,6 @@ for f in sorted(glob.glob("posts/*.json")) + sorted(glob.glob("reserve/[0-9]*.js
     if old and (not d.get("followup") or len(old) == len(links)): bad.append(f"{f}: повтор {old}")
     for l in links: seen[l] = f
 for n in json.load(open("reserve/index.json")):
-    json.load(open("reserve/" + n))
-json.load(open("history.json")); json.load(open("tips-plan.json"))
+    json.load(open('reserve/' + n, encoding='utf-8'))
+json.load(open('history.json', encoding='utf-8')); json.load(open('tips-plan.json', encoding='utf-8'))
 print("\n".join(bad) or "OK"); sys.exit(bool(bad))
