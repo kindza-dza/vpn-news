@@ -230,5 +230,26 @@
                        "Трутнев против китайской модели, блокировки не отменяют",
                        "Белые списки в регионах как норма"
                    ]
+    },
+    {
+        "date":  "2026-12-11",
+        "links":  [
+                      "https://www.securitylab.ru/news/585417.php",
+                      "https://habr.com/ru/articles/1118526/",
+                      "https://www.anti-malware.ru/news/2026-12-10-111332/52354",
+                      "https://certvde.com/de/advisories/VDE-2026-092",
+                      "https://www.rbc.ru/politics/10/12/2026/6b1a9c8cd8bd5963072f71ee",
+                      "https://www.zaks.ru/new/archive/view/270941",
+                      "https://www.lastampa.it/tech/2026/12/10/news/serie_a_siti_pirata_nordvpn_blocco_tribunale_milano-15823607/",
+                      "https://www.cert.org.cn/portal/yjtb/eydmtb/2026/12/660bc25d696f4ab1ab8b396c4a7edc4f.htm"
+                  ],
+        "topics":  [
+                       "MAX 26.44.0 собирает телеметрию VPN-соединений (не подтверждено независимо)",
+                       "Windows SMHNR: утечка реального IP при двух VPN-клиентах",
+                       "Критические уязвимости Big-LinX VPN Client (CVE-2026-108043/108045)",
+                       "Путин поручил доработать механизм отключений интернета и белых списков",
+                       "Суд Милана обязал NordVPN блокировать пиратские сайты Serie A",
+                       "Silver Fox: поддельные установщики VPN с трояном"
+                   ]
     }
 ]
