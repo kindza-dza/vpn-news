@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-19",
+  "text": "🛸 <b>КУ, чатлане! Утренняя VPN-сводка за 19 декабря</b>\nГлавное: в PHP закрыли критическую уязвимость, которую уже пытаются использовать, Google обновил Chrome, а Barracuda раскрыла атаки на почтовые шлюзы.\n\n🐘 <b>PHP: критическая дыра и первые атаки</b>\n17 декабря вышли PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 и 8.6.1. Они закрывают CVE-2026-150630 (9,2 из 10): ошибка при аварийном завершении вложенного скрипта в Apache позволяла работать с освобождённой памятью и могла привести к выполнению кода на сервере. Исправлена и CVE-2026-151113 в Apache и mod_php. BI.ZONE за ночь зафиксировала более 5 тыс. попыток эксплуатации, атакованы более 30 российских организаций. Ветка 8.2 поддерживается до 31 декабря. <a href=\"https://safe.cnews.ru/news/top/2026-12-18_v_php_nashli_ogromnuyu_dyrukotoruyu\">Подробнее</a> · <a href=\"https://www.rbc.ru/technology_and_media/18/12/2026/6b255a9442b2164a498efeb1\">РБК</a>\n\n🌐 <b>Chrome: обновление из-за критической ошибки</b>\nGoogle выпустила Chrome 159.0.8154.112 (для Windows и macOS — также .113). Обновление закрывает 16 уязвимостей, включая критическую CVE-2026-155242 в FileAPI — использование памяти после освобождения. Большую часть ошибок нашёл Синьян Гэ из Anthropic. Исправления в общем коде Chromium, поэтому обновиться стоит и Яндекс Браузеру, Edge, Opera, Brave и Vivaldi. <a href=\"https://kod.ru/chrome-claude-uyazvimost\">Подробнее</a> · <a href=\"https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html\">Chrome Releases</a>\n\n📧 <b>Barracuda: почтовые шлюзы взламывали через 0-day</b>\nBarracuda 16 декабря подтвердила атаки на Email Security Gateway через CVE-2026-151754 (9,2 по CVSS 4.0). Ошибка в веб-интерфейсе позволяет без аутентификации выполнять команды с правами веб-службы и потенциально повысить их до root; нужен лишь сетевой доступ к шлюзу. Исправление BNSF-40690 вышло для веток 9.2.x–9.4.x, с 9.1.x и старше — переход на 9.4.0.033. Патч не убирает следы взлома: проверьте неизвестные файлы, задачи планировщика и пропуски в журналах. <a href=\"https://www.securitylab.ru/news/585712.php\">Подробнее</a>\n\n🕸 <b>28 сайтов ждут чужой скрипт с мёртвого домена .su</b>\nАлександр Устименко (alivus) 18 декабря разобрал 100 тыс. доменов российских юрлиц. На 80 сайтах нашлись ссылки на скрипты с 48 доменов, которых уже нет в DNS; у 28 сайтов на WordPress это одна и та же jQuery с адреса в зоне .su. Если мёртвый домен зарегистрирует посторонний, он подменит библиотеку и получит выполнение кода на страницах без взлома серверов. SRI не нашлось ни на одном из 80 сайтов; успешных атак не подтверждено, названия компаний скрыты. <a href=\"https://www.securitylab.ru/news/585731.php\">Подробнее</a> · <a href=\"https://habr.com/ru/articles/1122030/\">Хабр</a>\n\n🐧 <b>Rekoobe: Linux-бэкдор прячется под системной службой</b>\n«Лаборатория Касперского» 18 декабря описала новую версию Linux-бэкдора Rekoobe, найденную в реальном инциденте. Он шифрует конфигурацию XOR, подменяет имя и параметры процесса, отключает дампы памяти и пытается ослабить SELinux; при root создаёт скрытую файловую систему в памяти на 256 МБ. После подключения доступны удалённые команды, передача файлов, перехват трафика и атаки на другие узлы. Своих эксплойтов и закрепления у образца нет, группировка не установлена. <a href=\"https://www.securitylab.ru/news/585723.php\">Подробнее</a> · <a href=\"https://securelist.ru/new-rekoobe-variant-linux-backdoor/118225/\">Securelist</a>\n\n🇧🇪 <b>Бельгия: утечка данных 600 тысяч человек</b>\nФедеральная служба финансов Бельгии сообщила о кибератаке, длившейся несколько дней: по её оценке, похищены данные около 600 тыс. граждан — примерно 5% населения страны. В основном это имена и почтовые индексы, у около 27 тыс. — номера банковских счетов. В ведомстве отметили: в значительной части файлов у атакующих уже были номера нацреестра или имена. Электронный обмен данными приостановили; доступа к счетам и Itsme у атакующих нет. <a href=\"https://www.dw.com/ru/vzlom-bazy-sluzby-finansov-hakery-pohitili-dannye-600-000-belgijcev/a-80265241\">Подробнее</a> · <a href=\"https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/\">VRT NWS</a>\n\n📌 <b>Коротко</b>\n• Серверам на PHP — обновление до 8.2.37, 8.3.38, 8.4.29, 8.5.14 или 8.6.1.\n• Barracuda ESG — патч BNSF-40690 и проверка журналов; браузерам на Chromium — проверить версию.\n• Мёртвые внешние скрипты и Linux-бэкдоры — повод для ревизии.",
+  "links": [
+    "https://safe.cnews.ru/news/top/2026-12-18_v_php_nashli_ogromnuyu_dyrukotoruyu",
+    "https://www.rbc.ru/technology_and_media/18/12/2026/6b255a9442b2164a498efeb1",
+    "https://kod.ru/chrome-claude-uyazvimost",
+    "https://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop_01147941507.html",
+    "https://www.securitylab.ru/news/585712.php",
+    "https://www.securitylab.ru/news/585731.php",
+    "https://habr.com/ru/articles/1122030/",
+    "https://www.securitylab.ru/news/585723.php",
+    "https://securelist.ru/new-rekoobe-variant-linux-backdoor/118225/",
+    "https://www.dw.com/ru/vzlom-bazy-sluzby-finansov-hakery-pohitili-dannye-600-000-belgijcev/a-80265241",
+    "https://www.vrt.be/vrtnws/nl/2026/12/18/cyberaanval-fod-financien/"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "anti-malware.ru",
+    "habr.com",
+    "cnews.ru",
+    "rbc.ru",
+    "kod.ru",
+    "tproger.ru",
+    "mk.ru",
+    "securelist.ru",
+    "chromereleases.googleblog.com",
+    "dw.com",
+    "vrt.be",
+    "baq.kz"
+  ],
+  "followup": false
+}
