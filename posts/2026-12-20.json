@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-20",
+  "text": "🛸 <b>КУ, чатлане! Утренняя VPN-сводка за 20 декабря</b>\nГлавное: банки США говорят об ИИ-атаках уровня DEFCON 1, Microsoft ускорила постквантовый переход, а абоненты «Ростелекома» жалуются на перебои.\n\n🏦 <b>Банки США: тревога из-за ИИ-атак</b>\n20 декабря SecurityLab пересказал материал WSJ: крупнейшие банки США столкнулись с волной кибератак и сравнивают угрозу с DEFCON 1. Собеседники WSJ подозревают Китай и другие государства, но не приводят доказательств проникновения в критичные системы; посольство Китая причастность отрицает. Особую тревогу вызывает открытая платформа ARTEX: ИИ-агенты сами выполняют этапы взлома и меняют тактику, а ФБР предупреждало о ней в ноябре. В отдельных случаях атакующие получали расширенные права менее чем за три часа. <a href=\"https://www.securitylab.ru/news/585769.php\">Подробнее</a>\n\n📂 <b>Deloitte: утекли данные 389 450 сотрудников</b>\nDeloitte раскрыла кражу зарплатных данных 389 450 сотрудников американского подразделения; инцидент обнаружили 21 сентября. По данным BleepingComputer и SecurityLab, похищены имена, даты рождения, номера соцстрахования, сведения о зарплате и банковские реквизиты, у части — номера корпоративных карт без срока действия и защитного кода. Клиенты и их системы не затронуты, а данные пока не замечены в открытом доступе, утверждает компания. Исполнителей не назвали, о выкупе не сообщалось. <a href=\"https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/\">Подробнее</a>\n\n🔐 <b>Microsoft ускоряет постквантовый переход</b>\nMicrosoft перенесла перевод критических продуктов и сервисов на гибридную криптографию с 2029 на конец 2027 года. Причина — опасение, что ИИ найдёт слабые места в нынешних алгоритмах раньше квантовых компьютеров. Доказательств практического взлома нет, а OpenAI и Anthropic заявили, что их находки не затрагивают новые постквантовые стандарты. Microsoft будет сочетать привычные алгоритмы с постквантовыми, присоединилась к PQC Alliance и в начале 2027 года обещает инструменты поиска устаревшей криптографии. <a href=\"https://www.securitylab.ru/news/585763.php\">Подробнее</a> · <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Microsoft</a>\n\n🌐 <b>«Ростелеком»: жалобы на интернет</b>\nАбоненты «Ростелекома» в нескольких регионах жалуются на перебои с интернетом как минимум с вечера 18 декабря. 19 декабря Detector404 зафиксировал рост обращений: чаще писали о Москве, Подмосковье и Самарской области, также о Петербурге, Тюмени, Пскове и Смоленске. На 01:59 мск 20 декабря в Москве и Подмосковье было 113 жалоб, в Петербурге — 163, в Тюмени — 157; люди сообщали о скорости до 10% от тарифа, обрывах и пинге 120 мс вместо 30. Официального подтверждения единой аварии, её причин и сроков восстановления нет. <a href=\"https://www.securitylab.ru/news/585768.php\">Подробнее</a> · <a href=\"https://yamal-media.ru/news/u-polzovatelej-rostelekoma-voznikli-sboi-v-rabote-interneta\">Ямал-Медиа</a>\n\n⚖️ <b>Волгоград: суд отклонил иск за отключения</b>\nЦентральный районный суд Волгограда 17 декабря отказал 24 жителям, требовавшим компенсации за перебои мобильного интернета и связи. Ответчиками были операторы, Роскомнадзор, УФСБ и губернатор; представитель губернатора заявила, что с сентября по декабрь 2025 года региональные власти ограничений не вводили. По словам юриста истцов, в материалах упоминалось соглашение УФСБ с операторами без даты. Иск подали в апреле 2026 года: суд трижды отказывался его рассматривать, но решения об отказе отменяли. <a href=\"https://kartoteka.news/news/194909-volgogradckij_sud_otkazal_v_udovletvorenii_iska_k_fsb_roskomnadzoru_i_operatoram_svjazi_iz-za_otkljuchenij_mobiljnogo_interneta\">Подробнее</a> · <a href=\"https://volg.mk.ru/social/2026/12/17/po-15-000-rubley-kazhdomu-sud-v-volgograde-ne-podderzhal-isk-borcov-za-internet.html\">МК</a>\n\n📌 <b>Коротко</b>\n• Банки США под ударом ИИ-атак; Deloitte потеряла данные 389 450 сотрудников.\n• Microsoft ускорила постквантовый переход на конец 2027 года.\n• «Ростелеком» без объяснений; суд в Волгограде отклонил иск за отключения.",
+  "links": [
+    "https://www.securitylab.ru/news/585769.php",
+    "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+    "https://www.securitylab.ru/news/585763.php",
+    "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "https://www.securitylab.ru/news/585768.php",
+    "https://yamal-media.ru/news/u-polzovatelej-rostelekoma-voznikli-sboi-v-rabote-interneta",
+    "https://kartoteka.news/news/194909-volgogradckij_sud_otkazal_v_udovletvorenii_iska_k_fsb_roskomnadzoru_i_operatoram_svjazi_iz-za_otkljuchenij_mobiljnogo_interneta",
+    "https://volg.mk.ru/social/2026/12/17/po-15-000-rubley-kazhdomu-sud-v-volgograde-ne-podderzhal-isk-borcov-za-internet.html"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "bleepingcomputer.com",
+    "microsoft.com",
+    "yamal-media.ru",
+    "kartoteka.news",
+    "volg.mk.ru",
+    "rbc.ru",
+    "vedomosti.ru",
+    "cnews.ru",
+    "tproger.ru",
+    "kod.ru",
+    "anti-malware.ru"
+  ],
+  "followup": false
+}
