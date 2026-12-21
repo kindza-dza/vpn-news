@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21-pm",
+  "text": "🛸 <b>КУ, чатлане! Вечерняя VPN-сводка за 21 декабря</b>\nГлавное: рынок VPN в России оценили в 45 млрд рублей, Kaspersky раскрыла атаку на iPhone через Instagram, а в Keycloak и Linux нашли критические уязвимости.\n\n💰 <b>VPN-рынок: оценка в 45 млрд рублей</b>\nMash 21 декабря оценил годовой оборот VPN-сервисов в России в 45 млрд рублей; методику издание не раскрыло. В стране работают 500–700 сервисов, выручка крупнейших достигает 850 млн рублей, а около 40% доходов уходит на серверы, маскировку трафика и платежи. Блогерам за интеграцию платят до 3 млн рублей за ролик, хотя реклама VPN запрещена с сентября 2025 года. <a href=\"https://www.securitylab.ru/news/585791.php\">Подробнее</a> · <a href=\"https://t.me/mash/80338\">Mash</a>\n\n📱 <b>iPhone: заражение через Instagram</b>\nKaspersky GReAT раскрыла кампанию против iPhone на iOS 13–18: Coruna атакует iOS 13–17, DarkSword — iOS 18. Заражение незаметно при загрузке вредоносного контента, запуск зафиксировали из Instagram, действий пользователя не требуется. Шпион собирает фото, буфер обмена и Keychain, целится в Coinbase, MetaMask, Trust Wallet и другие кошельки, и аккаунты Telegram и Instagram. Он работает до перезагрузки; Apple уязвимости закрыла — обновите iOS, перезагрузите телефон и проверьте сеансы. <a href=\"https://www.anti-malware.ru/news/2026-12-21-111332/52472\">Подробнее</a> · <a href=\"https://safe.cnews.ru/news/line/2026-12-21_laboratoriya_kasperskogo\">CNews</a>\n\n🌐 <b>TLS зависает, хотя TCP работает</b>\n7SoulssS7 в декабре описал отказы HTTPS: ping проходит, TCP на 443 встаёт за 170–175 мс, но рукопожатия TLS 1.2 и 1.3 не завершаются. Эпизоды по 15–20 минут каждые 1–2 часа шли и без VPN. В RIPE Atlas из России не прошли 15 из 356 проверок (4,21%), за рубежом — 0 из 1424. После смены SNI при том же IP доля отказов упала с 9,72% до 0,60%, но автор менял два параметра сразу и причину не установил. <a href=\"https://habr.com/ru/articles/1122916/\">Подробнее</a> · <a href=\"https://www.securitylab.ru/news/585790.php\">SecurityLab</a>\n\n🔐 <b>Keycloak: угон аккаунтов через SSO</b>\nУязвимость CVE-2026-127227 (9,6 балла) позволяет захватывать аккаунты, включая администраторские, без пароля и двухфакторного кода. Из-за логической ошибки успешный вход не привязывается к пользователю, и жертве не нужно ничего подтверждать. Опасно для систем с внешними провайдерами входа — Google, GitHub, Microsoft Entra ID. Патчи вышли в Keycloak 26.8.3 и сборках Red Hat; CERT-EU предупредила 17 декабря, эксплойт опубликован, но атаки пока не подтверждены. <a href=\"https://www.securitylab.ru/news/585787.php\">Подробнее</a>\n\n🎭 <b>F6: мошенники заработали 13 млрд рублей</b>\nF6 21 декабря опубликовала предварительные итоги: пять крупнейших схем принесли мошенникам не менее 13 млрд рублей в 2026 году. Учтены «Мамонт», FakeDate, DeliveryRAT, инвестиционные аферы и партнёрские программы; среднемесячный доход — 1,131 млрд рублей против 1,097 млрд годом ранее. На один атакуемый бренд приходилось 3428 фишинговых и 7761 мошеннический ресурс; площадок с вредоносными программами стало на 36% больше. Средняя сумма одного списания увеличилась с 7700 до 10 100 рублей. <a href=\"https://www.securitylab.ru/news/585776.php\">Подробнее</a> · <a href=\"https://www.f6.ru/media-center/press-releases/threats-to-brands-2026/\">F6</a>\n\n🐧 <b>Linux: дыра 9,8 балла в обычном TCP</b>\nУязвимость CVE-2026-98432 живёт в ядре Linux с версии 4.4: гонка при обработке входящих IPv4-соединений — одно ядро освобождает память, пока другое её читает. В октябре Claude от Anthropic сделала эксплойт с root, но только на стенде с MPTCP. Теперь Янн Хорн из Google Project Zero воспроизвёл её на обычном TCP, распределив соединение между ядрами через фрагментацию IP-пакетов. Red Hat: отключение MPTCP не защищает. Патчи вышли в октябре, нужна перезагрузка; реальных атак пока нет. <a href=\"https://www.securitylab.ru/news/585785.php\">Подробнее</a> · <a href=\"https://projectzero.google/2026/12/linux-ip-concurrency.html\">Project Zero</a>\n\n📌 <b>Коротко</b>\n• VPN-рынок России — оценка Mash в 45 млрд рублей без методики.\n• iPhone на iOS 13–18: обновить систему и перезагрузить телефон.\n• Зависание TLS при рабочем TCP не обязательно связано с VPN.\n• Администраторам: закрыть Keycloak и обновить ядро Linux.",
+  "links": [
+    "https://www.securitylab.ru/news/585791.php",
+    "https://t.me/mash/80338",
+    "https://www.anti-malware.ru/news/2026-12-21-111332/52472",
+    "https://safe.cnews.ru/news/line/2026-12-21_laboratoriya_kasperskogo",
+    "https://habr.com/ru/articles/1122916/",
+    "https://www.securitylab.ru/news/585790.php",
+    "https://www.securitylab.ru/news/585787.php",
+    "https://www.securitylab.ru/news/585776.php",
+    "https://www.f6.ru/media-center/press-releases/threats-to-brands-2026/",
+    "https://www.securitylab.ru/news/585785.php",
+    "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "anti-malware.ru",
+    "habr.com",
+    "cnews.ru",
+    "rbc.ru",
+    "kommersant.ru",
+    "tproger.ru",
+    "kod.ru",
+    "interfax.ru",
+    "vedomosti.ru"
+  ],
+  "followup": false
+}
