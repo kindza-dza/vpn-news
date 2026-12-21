@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-21",
+  "text": "🛸 <b>КУ, чатлане! Утренняя VPN-сводка за 21 декабря</b>\nГлавное: запросы к 8.8.8.8 из России отвечают серверы MSK-IX, в Open VSX нашли 16 вредоносных расширений, а на GitHub под видом исправлений прячут малварь.\n\n🌐 <b>DNS: ответы на 8.8.8.8 идут из России</b>\nRed Atlas 18–19 декабря проверил 386 узлов RIPE Atlas в 265 российских сетях: запросы к 8.8.8.8, Cloudflare и OpenDNS для youtube.com и whatsapp.com примерно в 41% случаев получали NXDOMAIN. Идентификатор сервера указывал на узлы ix.ru, а часть ответов шла с адресов 195.208.4.1 и 195.208.5.1, рекомендованных Роскомнадзором операторам для DNS НСДИ; признаки перехвата нашли на 169 из 379 узлов. По TCP, DoT, DoH и через Quad9 ложных ответов не было; точное место перехвата не установлено. <a href=\"https://habr.com/ru/articles/1122314/\">Подробнее</a> · <a href=\"https://www.securitylab.ru/news/585773.php\">SecurityLab</a>\n\n🧩 <b>Open VSX: 16 расширений с трояном</b>\nUnit 42 (Palo Alto Networks) 15 декабря раскрыла 16 вредоносных расширений Open VSX под видом линтеров Solidity: они искали ошибки в коде, но в фоне закреплялись через реестр Windows, LaunchAgent в macOS или systemd в Linux. Суммарно они набрали более 200 тысяч установок (часть, по оценке исследователей, накрутили боты); Windows-версия брала адрес из смарт-контракта Ethereum и запускала в памяти 11,8-МБ троян Fiber.Program.dll из JPEG. Расширения удалили из каталога до апреля 2026 года; в зоне риска были Cursor, Windsurf, VSCodium, Google Antigravity, Amazon Kiro и Eclipse Theia. <a href=\"https://www.securitylab.ru/news/585710.php\">Подробнее</a> · <a href=\"https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/\">Unit 42</a>\n\n🎣 <b>GitHub: фальшивые «исправления» с малварью</b>\nАнонимный исследователь нашёл 50 вредоносных комментариев от 36 аккаунтов в 45 репозиториях, включая Codex, Claude Code, Bambu Studio и прокси-клиент v2rayN. Каждый подгонялся под конкретную ошибку и предлагал «исправление» — однострочник PowerShell, который скачивает код с syslog[.]sbs, запускает его в памяти и затем runtime.exe под видом утилиты WinObj. Домен опасен по версии семи антивирусов, но больше 50 сервисов считают его чистым; автор одного обсуждения Claude Code, похоже, выполнил команду, после чего ветку закрыли. <a href=\"https://kod.ru/github-malware\">Подробнее</a>\n\n🔧 <b>Compiler Explorer: взлом через эксплойт ядра</b>\nСоздатель Compiler Explorer Мэтт Годболт опубликовал постмортем: 17 декабря сервис взломали через новый эксплойт ядра и заметили почти через сутки. Атакующие прочитали секреты с админской машины, подняли GPU-ноду в AWS за $700 и, судя по всему, запускали на ней DeepSeek, а после блокировки вернулись и снова получили root. Прямые расходы составили $1150; компиляторы, библиотеки и код сайта не изменились, но часть возможностей песочницы ограничили, а команда не исключает участия ИИ. <a href=\"https://tproger.ru/news/compiler-explorer-vzlomali-gpu-noda-atakuyushhih-stoila-proektu-7\">Подробнее</a>\n\n📊 <b>Yazio: утечка у счётчика калорий</b>\nРазработчик счётчика калорий Yazio подтвердил ТАСС взлом внутренней системы анализа данных: инцидент произошёл 15–16 ноября, злоумышленник вошёл по скомпрометированным техническим учётным данным. Могли попасть почта, имя, дата рождения, рост, вес, цели по питанию и сведения о подписках, а у части пользователей — город, индекс и данные фитнес-сервиса Polar. Компания заблокировала доступ и заменила учётные данные и ключи; общее число пострадавших не раскрыто, в техасском реестре указаны более 4,2 тыс. жителей. <a href=\"https://news.mail.ru/society/73550262/\">Подробнее</a>\n\n📌 <b>Коротко</b>\n• Запросы к публичным DNS из России массово перехватывают: ложный NXDOMAIN приходит с узлов НСДИ.\n• В Open VSX нашли 16 расширений-линтеров с 200 тысячами установок, а на GitHub под видом исправлений прячут малварь.\n• Compiler Explorer ограничил песочницу после взлома; Yazio раскрыла утечку данных пользователей.",
+  "links": [
+    "https://habr.com/ru/articles/1122314/",
+    "https://www.securitylab.ru/news/585773.php",
+    "https://www.securitylab.ru/news/585710.php",
+    "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
+    "https://kod.ru/github-malware",
+    "https://tproger.ru/news/compiler-explorer-vzlomali-gpu-noda-atakuyushhih-stoila-proektu-7",
+    "https://news.mail.ru/society/73550262/"
+  ],
+  "sources": [
+    "habr.com",
+    "securitylab.ru",
+    "unit42.paloaltonetworks.com",
+    "kod.ru",
+    "tproger.ru",
+    "news.mail.ru",
+    "rbc.ru",
+    "cnews.ru",
+    "anti-malware.ru",
+    "kommersant.ru",
+    "vedomosti.ru",
+    "interfax.ru",
+    "moscowtimes.org"
+  ],
+  "followup": false
+}
