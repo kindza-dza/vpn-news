@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "text": "🛸 <b>КУ, чатлане! Утренняя VPN-сводка за 22 декабря</b>\n\nГлавное: Apple закрыла три уязвимости в iOS, Webmin получил 9,3 за обход входа, а каталог AI-навыков skills.sh заполонили стилеры.\n\n📱 <b>iOS 27.3.1: три уязвимости закрыты</b>\nApple 21 декабря выпустила iOS и iPadOS 27.3.1. Ошибка MobileBackup (CVE-2026-145459) позволяла выполнить код через особую базу SQLite; Apple знает о попытке использовать её в сложной атаке против конкретных людей. Также закрыты ошибка BoringSSL для перехвата трафика сетевым атакующим и ошибка WebKit (CVE-2026-145443), из-за которой сайт узнавал реальный IP при Private Relay. Обновление доступно для iPhone 11 и новее; Hotd0g для угона сессии Telegram в 27.3.1 не исправлена — по данным «Код.ру», патч только в 27.4 Beta 1. <a href=\"https://kod.ru/ios-27-3-1-uyazvimost\">Подробнее</a> · <a href=\"https://support.apple.com/en-us/150281\">Apple</a>\n\n🖥 <b>Webmin: обход входа с оценкой 9,3</b>\nVulnCheck 21 декабря раскрыла CVE-2026-156569 в Webmin: уязвимы версии по 2.680 включительно, оценка 9,3 из 10 по CVSS 4.0. При полных диалогах PAM и входе только через PAM пробелы в имени пользователя или заголовке Host позволяют выдать неудачный вход за успешный и получить права root. Исправление уже в исходниках и указано в changelog Webmin 2.690, но последней стабильной версией в официальном репозитории на 21 декабря оставалась 2.680. Атак пока не зафиксировано; проблема особенно важна для панелей Virtualmin у провайдеров. <a href=\"https://www.securitylab.ru/news/585797.php\">Подробнее</a> · <a href=\"https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection\">VulnCheck</a>\n\n🧪 <b>Gemini CLI: ключ утёк через pull request</b>\nSafeDep описала кампанию против open-source проектов: с 18 по 20 декабря два GitHub-аккаунта отправили 34 pull request в 19 репозиториев, включая Gemini CLI, Supabase и Excalidraw. Ни один PR не приняли, но в первой волне код успел выполниться в девяти проектах. В Gemini CLI код из fork получил ключ Gemini API через GitHub Actions, зашифровал его и опубликовал в артефакте на 812 байт; исправление предлагали ещё в июне, но бот закрыл PR. На 21 декабря публичного подтверждения исправления и отзыва ключа не было, CVE не присвоен. <a href=\"https://www.securitylab.ru/news/585796.php\">Подробнее</a> · <a href=\"https://github.com/google-gemini/gemini-cli/issues/30958\">issue</a>\n\n🧩 <b>skills.sh: 9 тысяч поддельных навыков</b>\nJFrog 21 декабря раскрыла кампанию LeaderboardCoup в skills.sh, каталоге AI-навыков. Tproger пишет о примерно 9100 подделках: 3778 на surge.sh и 5327 в 448 GitHub-репозиториях; загрузчик подтверждён в 6 образцах с surge.sh и 347 репозиториях. Поддельные SKILL.md побуждают агента запустить скрипт, который на Windows ставит стилер паролей, cookie, данных криптокошельков, сессий Steam и Roblox. Счётчики surge-навыков показывали около 101 млн установок, но JFrog не исключает накрутку; часть навыков прошла все три проверки. Vercel уже убрала surge.sh из выдачи, GitHub удаляет репозитории. <a href=\"https://tproger.ru/news/vredonosnye-skilly-dlya-ii-agentov-vywli-v-top-skills-sh\">Подробнее</a> · <a href=\"https://www.securitylab.ru/news/585795.php\">SecurityLab</a>\n\n🎣 <b>CITA Lab: фальшивые собеседования и $6,3 млрд</b>\nФБР предупредило о фиктивной блокчейн-компании CITA Lab, связанной с северокорейской группой TraderTraitor. Соискателям-DevOps под видом собеседований предлагали скачать репозиторий с вредоносным ПО для кражи учётных данных и криптоактивов. По данным Bloomberg, сотрудника Binance так заманили на фиктивное собеседование, и заражение стало отправной точкой октябрьского взлома биржи на $6,3 млрд; КНДР обвинения отрицает. Инфраструктуру CITA Lab отключили в октябре; ФБР просит сообщать о контактах. <a href=\"https://www.securitylab.ru/news/585789.php\">Подробнее</a> · <a href=\"https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front\">The Record</a>\n\n📌 <b>Коротко</b>\n• Apple закрыла три уязвимости в iOS 27.3.1, но Hotd0g для сессии Telegram остаётся.\n• Администраторам Webmin стоит проверить режим PAM; разработчикам — перевыпустить ключи сборок.\n• Скиллы из skills.sh и «тестовые задания» могут нести стилер.",
+  "links": [
+    "https://kod.ru/ios-27-3-1-uyazvimost",
+    "https://support.apple.com/en-us/150281",
+    "https://www.securitylab.ru/news/585797.php",
+    "https://www.vulncheck.com/advisories/webmin-through-2.680-authentication-bypass-via-pam-conversation-login-field-injection",
+    "https://www.securitylab.ru/news/585796.php",
+    "https://github.com/google-gemini/gemini-cli/issues/30958",
+    "https://tproger.ru/news/vredonosnye-skilly-dlya-ii-agentov-vywli-v-top-skills-sh",
+    "https://www.securitylab.ru/news/585795.php",
+    "https://www.securitylab.ru/news/585789.php",
+    "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "anti-malware.ru",
+    "tproger.ru",
+    "kod.ru",
+    "cnews.ru",
+    "rbc.ru",
+    "vedomosti.ru"
+  ],
+  "followup": false
+}
