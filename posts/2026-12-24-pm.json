@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-24-pm",
+  "text": "🛸 <b>КУ, чатлане! Вечерняя VPN-сводка за 24 декабря</b>\n\nГлавное: подделка подписи SMB, атака на Trellix HX, троян Winimbus, статистика возвратов по СБП и штраф для оператора ПИК.\n\n🪟 <b>Windows: подпись SMB можно подделать</b>\nMicrosoft предупредила об уязвимости CVE-2026-126983 в SMB 3.1.1: из-за повтора nonce в AES-GMAC перехватчик трафика может получить две подписи одним ключом, вычислить ключ аутентификации и подписывать свои запросы. Без учётной записи он сможет читать, менять и удалять файлы пользователя. Оценка — 7,4 балла, патча пока нет; затронуты Windows 11 от 23H2 до 26H2, Windows Server 2022 и 2025. До исправления Microsoft советует обязательное шифрование SMB, AES-CMAC вместо AES-GMAC или отключение SMB Multichannel. <a href=\"https://www.securitylab.ru/news/585889.php\">Подробнее</a> · <a href=\"https://msrc.microsoft.com/update-guide/vulnerability/ADV260003\">Microsoft</a>\n\n🛡 <b>Trellix HX: атака на средство защиты</b>\nTrellix подтвердила эксплуатацию нулевого дня в платформе защиты конечных точек HX: доступное из интернета устройство можно захватить удалённо и без учётных данных. Самая опасная из трёх исправленных ошибок — CVE-2026-13403 (10 баллов): через генерацию PDF можно подделать серверный запрос и выполнить команды; ещё две, по 9,2, обходят проверки прав и аутентификацию. Атаки подтвердились 5 декабря, ручной патч вышел 7-го, автообновление — с 12-го. Владельцам HX-DMZ советуют отключить устройства от сети и поставить специальный патч, а при признаках компрометации заменить ключи PKI и заново развернуть агентов. <a href=\"https://www.securitylab.ru/news/585877.php\">Подробнее</a> · <a href=\"https://tproger.ru/news/uyazvimost-v-trellix-hx-pozvolyala-zahvatit-server-zashhity-bez-pa\">Tproger</a>\n\n🪤 <b>Winimbus: троян вместо премии</b>\n«Лаборатория Касперского» обнаружила десятки писем якобы от «Социально-трудовой службы» об изменении порядка начисления зарплат и премий. К письму приложен архив с паролем, указанным в тексте; после запуска файла в браузере открывается PDF, а на компьютер незаметно ставится троян Winimbus. Он собирает данные о дисках и каталогах, выгружает файлы и может работать прокси для доступа к внутренним ресурсам. Для автозапуска он каждый час создаёт задание в планировщике Windows; сведения о выплатах лучше проверять через бухгалтерию или отдел кадров. <a href=\"https://www.securitylab.ru/news/585895.php\">Подробнее</a> · <a href=\"https://www.kaspersky.ru/about/press-releases/laboratoriya-kasperskogo-obnaruzhila-vredonosnuyu-rassylku-pod-vidom-uvedomlenij-ob-izmenenii-poryadka-nachisleniya-zarplat-i-premij\">Касперский</a>\n\n💳 <b>СБП: вернули три рубля из ста</b>\nПо отчётам Банка России за девять месяцев 2026 года мошенники похитили через СБП 7,74 млрд рублей, а гражданам вернули около 244 млн — 3,15%. Зарегистрировано более 383 тыс. таких операций, невозмещённые потери — примерно 7,5 млрд рублей. С карт списали 4,28 млрд рублей в более чем 740 тыс. случаях, но вернули 11,35% — в 3,6 раза больше, чем по СБП. С 1 января 2027 года НСПК будет штрафовать банки на 50–500 тыс. рублей за превышение уровня мошеннических платежей в магазинах. <a href=\"https://www.securitylab.ru/news/585879.php\">Подробнее</a> · <a href=\"https://www.kommersant.ru/doc/9206040\">Коммерсантъ</a>\n\n📡 <b>ФАС оштрафовала оператора ПИК на 58 млн</b>\nФАС оштрафовала входящего в группу ПИК оператора связи «Ловител» на 58 млн рублей за ограничение доступа других провайдеров в многоквартирные дома застройщика в Москве, Подмосковье и Петербурге. Это оборотный штраф; к ответственности привлекли и должностных лиц управляющих компаний ПИК. В декабре 2025 года служба признала группу нарушившей антимонопольное законодательство и обязала обеспечить равный доступ; после чего УК рассмотрели 330 заявок операторов, а «Ловител» опубликовал правила доступа к своей кабельной канализации. <a href=\"https://rg.ru/2026/12/24/fas-oshtrafovala-operatora-sviazi-pik-na-58-mln-rublej-za-nedopusk-konkurentov.html\">Подробнее</a> · <a href=\"https://www.cnews.ru/news/top/2026-12-24_monopolizm_ne_projdetkrupnyj\">CNews</a>\n\n📌 <b>Коротко</b>\n• SMB 3.1.1: подпись AES-GMAC можно подделать, патча пока нет.\n• Trellix HX атаковали через уязвимость с оценкой 10 баллов; HX-DMZ отключают от сети.\n• Winimbus маскируется под уведомление о премии, а через СБП возвращают лишь 3,15% украденного.\n• Оператор ПИК «Ловител» оштрафован на 58 млн рублей.",
+  "links": [
+    "https://www.securitylab.ru/news/585889.php",
+    "https://msrc.microsoft.com/update-guide/vulnerability/ADV260003",
+    "https://www.securitylab.ru/news/585877.php",
+    "https://tproger.ru/news/uyazvimost-v-trellix-hx-pozvolyala-zahvatit-server-zashhity-bez-pa",
+    "https://www.securitylab.ru/news/585895.php",
+    "https://www.kaspersky.ru/about/press-releases/laboratoriya-kasperskogo-obnaruzhila-vredonosnuyu-rassylku-pod-vidom-uvedomlenij-ob-izmenenii-poryadka-nachisleniya-zarplat-i-premij",
+    "https://www.securitylab.ru/news/585879.php",
+    "https://www.kommersant.ru/doc/9206040",
+    "https://rg.ru/2026/12/24/fas-oshtrafovala-operatora-sviazi-pik-na-58-mln-rublej-za-nedopusk-konkurentov.html",
+    "https://www.cnews.ru/news/top/2026-12-24_monopolizm_ne_projdetkrupnyj"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "tproger.ru",
+    "anti-malware.ru",
+    "kommersant.ru",
+    "cnews.ru",
+    "rg.ru",
+    "vz.ru",
+    "tvspb.ru",
+    "kod.ru"
+  ],
+  "followup": false
+}
