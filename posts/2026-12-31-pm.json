@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31-pm",
+  "text": "🛸 <b>КУ, чатлане! Вечерняя VPN-сводка за 31 декабря</b>\n\nГлавное: бракованные TLS-сертификаты Минцифры, root на Linux через TCP-пакеты, блокировки LaLiga, прорехи шифрования облаков, взлом Apache и W3C и стоп рекламы «Яндекса».\n\n🔐 <b>Минцифры: 336 TLS-сертификатов с нарушениями</b>\nЯков Пушной проверил 44 717 российских сертификатов из журналов прозрачности и нашёл 336 с нарушениями стандарта RFC 5280. Все их выпустил государственный УЦ Russian Trusted Sub CA, 265 — для НСПК. В 317 сертификатах противоречат два поля, ещё в 14 дважды повторяется расширение; исправить это без перевыпуска нельзя. cryptography для Python отвергла все 336, Go — 19, GnuTLS — 14. Перехвата трафика не выявлено. <a href=\"https://www.securitylab.ru/news/586104.php\">Подробнее</a>\n\n🐧 <b>Linux: root через обычные TCP-пакеты</b>\nХёнву Ким 24 декабря показал THE-TCP-RCE: на Debian 9.1 с Nginx по умолчанию хватило открытого TCP-порта. Без входа и без уязвимости в самом Nginx он удалённо создал в корне файл /pwn от имени root при включённой KASLR. Атака использует гонку при обработке IPv4-опций, исправленную ещё в 2017 году, и утечку CVE-2019-10639. Ошибки закрыты, атак не зафиксировано; проверить ядро стоит на давно не обновлявшихся роутерах. <a href=\"https://www.securitylab.ru/news/586105.php\">Подробнее</a>\n\n🌐 <b>OONI: блокировки LaLiga задели 554 тыс. доменов</b>\nАртуро Филасто 29 декабря на 40C3 представил доклад OONI. Блокировки IP-адресов пиратских трансляций LaLiga с января по июнь 2026 года задели более 554 тыс. доменов, включая сайты Amnesty International и Greenpeace. На одну сеть Cloudflare пришлось 501 тыс. (около 90%), в отдельные часы 4–20 адресов лишали доступа к 400 тыс. доменов. В сети Digi Mobil нашли MitM-перехват на 7 334 IP. <a href=\"https://www.securitylab.ru/news/586062.php\">Подробнее</a> · <a href=\"https://www.cnews.ru/news/top/2026-12-31_antipiratskaya_operatsiya_paralizovala\">CNews</a>\n\n☁️ <b>Облака: «сквозное шифрование» проверили на практике</b>\nКриптограф Паскаль Шерли на 40C3 проверил Proton, Internxt и Filen. В Filen не проверяются ключи получателей при обмене файлами — недобросовестный сервер мог бы читать данные в общих папках. В Internxt — 15 проблем, включая ошибку настольного приложения, которая могла вести к удалённому выполнению кода в версиях до 2.6.12. Ещё риски — доставка кода из браузера и обновления без проверки подписи; кражи файлов не доказано. <a href=\"https://www.securitylab.ru/news/586045.php\">Подробнее</a>\n\n🛠 <b>Apache и W3C: взлом через демостенд и HTML-валидатор</b>\nApache Foundation: взлом через публичную демоверсию Syncope, где посетителям давали права администратора; украдены резервные копии с учётными данными. Релизы и код, по предварительной оценке, не пострадали. W3C 19 декабря атаковали через уязвимость HTML-валидатора Nu: за 32 часа злоумышленник скопировал каталог пользователей с хешами паролей и читал почту. Пароли сброшены, 26 декабря нашли ещё одно вторжение, автопубликацию документов отключили. <a href=\"https://tproger.ru/news/infrastrukturu-fonda-apache-i-w3c-vzlomali-cherez-demostend-i-htm\">Подробнее</a>\n\n📣 <b>«Яндекс» отключил рекламу в Telegram и YouTube</b>\nС 30 декабря «Яндекс» отключил рекламу и монетизацию каналов в Telegram и YouTube в России; 28 декабря он перестал выпускать новые рекламные посты. Причина — решение ФАС: с 1 января 2027 года реклама на площадках запрещена, штрафы — от 2–2,5 тыс. рублей для граждан до 100–500 тыс. для юрлиц. Авторам советуют отменить январские размещения и проверить автопостинг; начисленное за декабрь выплатят в январе при сумме от 3 тыс. рублей по договору. <a href=\"https://www.cnews.ru/news/top/2026-12-31_yandeks_prekratil_monetizatsiyu\">Подробнее</a> · <a href=\"https://tproger.ru/news/yandeks-otklyuchil-svoi-reklamnye-ssylki-v-telegram-i-na-youtube\">Tproger</a>\n\n📌 <b>Коротко</b>\n• Минцифры: 336 сертификатов с нарушениями стандарта.\n• Linux: root-атака через TCP-пакеты; ошибки закрыты.\n• OONI: 554 тыс. доменов задели блокировки IP.\n• Filen, Internxt и Proton: недочёты шифрования, кражи нет.\n• Apache и W3C: взломы через публичные сервисы, пароли сброшены.\n• «Яндекс» прекратил рекламу и монетизацию в Telegram и YouTube.",
+  "links": [
+    "https://www.securitylab.ru/news/586104.php",
+    "https://www.securitylab.ru/news/586105.php",
+    "https://www.securitylab.ru/news/586062.php",
+    "https://www.cnews.ru/news/top/2026-12-31_antipiratskaya_operatsiya_paralizovala",
+    "https://www.securitylab.ru/news/586045.php",
+    "https://tproger.ru/news/infrastrukturu-fonda-apache-i-w3c-vzlomali-cherez-demostend-i-htm",
+    "https://www.cnews.ru/news/top/2026-12-31_yandeks_prekratil_monetizatsiyu",
+    "https://tproger.ru/news/yandeks-otklyuchil-svoi-reklamnye-ssylki-v-telegram-i-na-youtube"
+  ],
+  "sources": [
+    "securitylab.ru",
+    "cnews.ru",
+    "tproger.ru",
+    "anti-malware.ru",
+    "habr.com",
+    "kod.ru",
+    "rbc.ru",
+    "kommersant.ru",
+    "interfax.ru"
+  ],
+  "followup": false
+}
