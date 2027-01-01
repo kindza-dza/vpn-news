@@ -3,5 +3,6 @@
  "10-screen-access.json",
  "11-root-ca.json",
  "12-tracker.json",
- "13-clickfix.json"
+ "13-clickfix.json",
+ "14-public-wifi.json"
 ]
