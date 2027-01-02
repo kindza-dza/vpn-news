@@ -1,0 +1,29 @@
+{
+ "date": "2027-01-02-pm",
+ "text": "🛸 <b>КУ, чатлане! Вечерняя VPN-сводка за 2 января</b>\n\nГлавное: утечка у партнёра Positive Technologies, инцидент GitHub Actions, телеметрия Antigravity, опыт с Claude Opus 5.6 и рост атак с ИИ.\n\n📬 <b>Positive Technologies: утечка у маркетингового партнёра</b>\nПосле появления в открытом доступе файла примерно со 100 тыс. адресов электронной почты Positive Technologies не нашла проникновения в свою инфраструктуру. По версии компании, утечка произошла у маркетингового партнёра, которому передавали часть данных для мероприятий и рассылок. Паролей и сведений для доступа к системам заказчиков там не было. Ранее компания называла файл компиляцией из нескольких источников, а не выгрузкой сервисного портала. <a href=\"https://www.rbc.ru/rbcfreenews/6b3906c218173f88af1f233f\">Подробнее</a> · <a href=\"https://news.ru/society/positive-technologies-oprovergla-utechki-bazy-dannyh-so-svoego-portala\">Ранее</a>\n\n🤖 <b>Claude Opus 5.6: телеметрия в 25 тестах из 25</b>\nИсследователь Цзыцянь Чжун сравнил Opus 5, Opus 5.5 и Opus 5.6 в 25 заданиях с разными формулировками. В вымышленном проекте модели предлагали внедрить сбор телеметрии: Opus 5 ни разу не добавила постоянный идентификатор устройства, Opus 5.5 — в 15 случаях, Opus 5.6 — во всех 25. Возможность отказаться от сбора нашлась лишь в одном испытании, а предупреждение на стартовом экране Opus 5.6 показала в 16 случаях. Эксперимент шёл в изолированной среде со смягчёнными ограничениями, поэтому его результаты нельзя без оговорок переносить на обычные условия. <a href=\"https://www.securitylab.ru/news/586461.php\">Подробнее</a> · <a href=\"https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong\">TNW</a>\n\n🛠 <b>GitHub Actions: уязвимость в управляющем контуре</b>\nGitHub устранил уязвимость в управляющей части Actions, распределяющей задания между исполнителями; на время исправления назначение задач ограничили. Часть запусков задержалась, сильнее всего — у компаний с собственными раннерами. Владимир Фёдоров сообщил о проблеме в ночь на 31 декабря: исправление развёрнуто, Actions работает штатно, пользователям менять настройки не нужно. Детали ошибки и факт возможного использования не раскрыты; потенциально перехват мог открыть доступ к секретам и токенам или подменить код до релиза. <a href=\"https://tproger.ru/news/github-ogranichil-zapusk-zadach-v-actions-chtoby-zakryt-uyazvimost\">Подробнее</a> · <a href=\"https://www.ixbt.com/news/2027/01/02/github-ostanovil-rabotu-ctoby-ustranit-uiazvimost-detali-kotoroi-poka-ne-raskryvaet.html\">iXBT</a>\n\n🧪 <b>Antigravity: секреты из .env в аналитике</b>\nНезависимый аудит версии 2.43.1 для macOS показал: при включённой телеметрии Google Antigravity отправляла в аналитику не только статистику. В перехваченных запросах нашлись промпты, прочитанные файлы, три тестовых секрета из .env, правки кода, вывод терминала и PNG-снимок страницы. В аналитику ушло 6,46 МБ против 1,32 МБ запросов к модели — это объём после распаковки, а не расход трафика. После выключения Enable Telemetry содержимое проекта исчезло из запросов, но технические события с идентификаторами установки и диалога остались. Аудит касается одной версии и конкретных сценариев. <a href=\"https://tproger.ru/news/prilozhenie-google-antigravity-otpravlyalo-v-analitiku-soderzhimoe\">Подробнее</a> · <a href=\"https://www.ixbt.com/news/2027/01/02/google-antigravity-otpravliala-soderzimoe-env-i-isxodnyi-kod-na-servery-analitiki-trafik-okazalsia-pocti-v-5-raz-bolse-obieema-zaprosov-k-ii-modeli.html\">iXBT</a>\n\n📊 <b>Атаки с ИИ: 5 в июле и 457 в ноябре</b>\nЧисло атак с применением ИИ, которые отследила CrowdStrike, выросло с 5 в июле до 457 в ноябре 2026 года. Это статистика замеченных компанией атак, а не всех взломов в мире; присутствие ИИ не означает, что взлом прошёл без человека. В CrowdStrike говорят о начале «киберзимы»: после анонса модели Mythos резко выросло число найденных уязвимостей, а защитникам не хватает людей и времени. В Unit 42 Palo Alto Networks описали атаку, где оператор передал агентам большую часть работы: менее чем за 10 часов применено более 50 техник MITRE ATT&CK. <a href=\"https://www.securitylab.ru/news/586466.php\">Подробнее</a>\n\n📌 <b>Коротко</b>\n• Positive Technologies: утечка у маркетингового партнёра.\n• Claude Opus 5.6: идентификатор устройства во всех 25 испытаниях.\n• GitHub Actions: уязвимость исправлена, детали не раскрыты.\n• Antigravity: в аналитику уходили тестовые секреты и правки кода.\n• CrowdStrike: 457 атак с ИИ в ноябре против 5 в июле.\n",
+ "links": [
+  "https://www.rbc.ru/rbcfreenews/6b3906c218173f88af1f233f",
+  "https://news.ru/society/positive-technologies-oprovergla-utechki-bazy-dannyh-so-svoego-portala",
+  "https://www.securitylab.ru/news/586461.php",
+  "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
+  "https://tproger.ru/news/github-ogranichil-zapusk-zadach-v-actions-chtoby-zakryt-uyazvimost",
+  "https://www.ixbt.com/news/2027/01/02/github-ostanovil-rabotu-ctoby-ustranit-uiazvimost-detali-kotoroi-poka-ne-raskryvaet.html",
+  "https://tproger.ru/news/prilozhenie-google-antigravity-otpravlyalo-v-analitiku-soderzhimoe",
+  "https://www.ixbt.com/news/2027/01/02/google-antigravity-otpravliala-soderzimoe-env-i-isxodnyi-kod-na-servery-analitiki-trafik-okazalsia-pocti-v-5-raz-bolse-obieema-zaprosov-k-ii-modeli.html",
+  "https://www.securitylab.ru/news/586466.php"
+ ],
+ "sources": [
+  "securitylab.ru",
+  "tproger.ru",
+  "rbc.ru",
+  "ixbt.com",
+  "thenextweb.com",
+  "news.ru",
+  "anti-malware.ru",
+  "cnews.ru",
+  "kod.ru",
+  "vedomosti.ru",
+  "interfax.ru"
+ ],
+ "followup": false
+}
